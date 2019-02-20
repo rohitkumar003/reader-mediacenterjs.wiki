@@ -1,2 +1,2 @@
 Welcome to the reader-mediacenterjs wiki!
-[download](*.zip)
+[download](master-8b79223.zip)
