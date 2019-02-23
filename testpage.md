@@ -1,1 +1,1 @@
-[download link] ("master-61d2b96.zip")
+[download link] (reader-mediacenterjs.wiki/master-61d2b96.zip)
